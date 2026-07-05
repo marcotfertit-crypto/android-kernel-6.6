@@ -1,0 +1,1 @@
+savedcmd_drivers/media/rc/built-in.a := rm -f drivers/media/rc/built-in.a;  printf "drivers/media/rc/%s " keymaps/built-in.a rc-main.o rc-ir-raw.o ir-sharp-decoder.o ir-xmp-decoder.o | xargs ar cDPrST drivers/media/rc/built-in.a

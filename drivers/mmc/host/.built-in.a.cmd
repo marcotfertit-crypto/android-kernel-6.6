@@ -1,0 +1,1 @@
+savedcmd_drivers/mmc/host/built-in.a := rm -f drivers/mmc/host/built-in.a;  printf "drivers/mmc/host/%s " sdhci.o sdhci-pci-core.o sdhci-pci-o2micro.o sdhci-pci-arasan.o sdhci-pci-dwc-mshc.o sdhci-pci-gli.o sdhci-acpi.o sdhci-pltfm.o cqhci-core.o | xargs ar cDPrST drivers/mmc/host/built-in.a

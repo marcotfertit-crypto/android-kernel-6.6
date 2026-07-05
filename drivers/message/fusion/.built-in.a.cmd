@@ -1,0 +1,1 @@
+savedcmd_drivers/message/fusion/built-in.a := rm -f drivers/message/fusion/built-in.a;  printf "drivers/message/fusion/%s " mptbase.o mptscsih.o mptspi.o | xargs ar cDPrST drivers/message/fusion/built-in.a

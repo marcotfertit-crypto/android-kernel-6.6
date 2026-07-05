@@ -1,0 +1,1 @@
+savedcmd_drivers/md/built-in.a := rm -f drivers/md/built-in.a;  printf "drivers/md/%s " dm-uevent.o dm.o dm-table.o dm-target.o dm-linear.o dm-stripe.o dm-ioctl.o dm-io.o dm-kcopyd.o dm-sysfs.o dm-stats.o dm-rq.o dm-io-rewind.o dm-builtin.o dm-bufio.o dm-crypt.o dm-verity-fec.o dm-verity-target.o | xargs ar cDPrST drivers/md/built-in.a

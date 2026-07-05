@@ -1,0 +1,1 @@
+savedcmd_drivers/input/serio/built-in.a := rm -f drivers/input/serio/built-in.a;  printf "drivers/input/serio/%s " serio.o i8042.o serport.o pcips2.o libps2.o serio_raw.o hyperv-keyboard.o | xargs ar cDPrST drivers/input/serio/built-in.a

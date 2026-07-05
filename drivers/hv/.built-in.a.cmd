@@ -1,0 +1,1 @@
+savedcmd_drivers/hv/built-in.a := rm -f drivers/hv/built-in.a;  printf "drivers/hv/%s " vmbus_drv.o hv.o connection.o channel.o channel_mgmt.o ring_buffer.o hv_trace.o hv_common.o | xargs ar cDPrST drivers/hv/built-in.a
