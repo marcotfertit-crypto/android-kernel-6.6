@@ -1,0 +1,14 @@
+*.o
+*.o.cmd
+*.a
+*.ko
+.tmp_*
+vmlinux*
+System.map
+Module.symvers
+modules.*
+*.mod
+*.mod.c
+arch/x86/boot/
+tools/objtool/
+.cache.mk

@@ -1,0 +1,1 @@
+savedcmd_arch/x86/crypto/built-in.a := rm -f arch/x86/crypto/built-in.a;  printf "arch/x86/crypto/%s " aesni-intel_asm.o aesni-intel_glue.o aesni-intel_avx-x86_64.o aes_ctrby8_avx-x86_64.o | xargs ar cDPrST arch/x86/crypto/built-in.a
