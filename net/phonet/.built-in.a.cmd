@@ -1,0 +1,1 @@
+savedcmd_net/phonet/built-in.a := rm -f net/phonet/built-in.a;  printf "net/phonet/%s " pn_dev.o pn_netlink.o socket.o datagram.o sysctl.o af_phonet.o pep.o pep-gprs.o | xargs ar cDPrST net/phonet/built-in.a
